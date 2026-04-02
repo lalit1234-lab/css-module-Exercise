@@ -1,0 +1,57 @@
+/* src/components/Card/Card.module.css */
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease, border-color 0.4s ease;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+:global(body.dark-theme) .container {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+:global(body.dark-theme) .container:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+}
+
+.imagePlaceholder {
+  height: 140px;
+  background: linear-gradient(135deg, #a855f7, #3b82f6);
+  width: 100%;
+}
+
+.content {
+  padding: 1.5rem;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #3b82f6; /* Bold and blue as requested */
+  margin: 0 0 12px 0;
+}
+
+.description {
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+:global(body.dark-theme) .description {
+  color: #94a3b8;
+}
